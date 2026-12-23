@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vet Hospital</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🐾 Vet Hospital Records</h1>
+
+  <form id="form">
+    <input id="animal" placeholder="Animal name" required>
+    <input id="species" placeholder="Species (dog, cow, goat...)" required>
+    <input id="owner" placeholder="Owner name" required>
+    <input id="phone" type="tel" placeholder="Owner phone" required>
+    <input id="date" type="date" required>
+    <textarea id="notes" placeholder="Problem and treatment" required></textarea>
+    <button>Save visit</button>
+  </form>
+
+  <input id="search" placeholder="Search by animal or owner">
+  <ul id="list"></ul>
+
+  <script src="script.js"></script>
+</body>
+</html> 
